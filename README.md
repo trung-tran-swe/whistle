@@ -200,3 +200,17 @@ under CC BY-SA 4.0.
 python -m pip install -e ".[dev]"
 python -m pytest
 ```
+
+
+## Donations
+
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/trung-tran-swe?style=social)](https://github.com/sponsors/trung-tran-swe)
+
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="BuyMeACoffee" width="100">](https://buymeacoffee.com/trung.tran.swe)
+
+[![Paypal](https://img.shields.io/badge/paypal-ttran7977-yellow?style=social&logo=paypal)](https://www.paypal.com/paypalme/ttran7977)
+
+
+## License
+
+MIT License.
